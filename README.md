@@ -15,8 +15,6 @@ I build reliable software, automate quality checks, and explore Generative AI an
 ---
 
 ## About me
-
-- 🔍 **QA Intern at Toba Tech Solution**, working with manual testing, REST API testing, regression testing, Jira, and Selenium.
 - 🧪 I build reusable **UI and API automation frameworks** with Java, Selenium, TestNG, Rest Assured, Maven, Allure, and GitHub Actions.
 - ⚙️ I develop full-stack applications using **TypeScript, React, Node.js, Express/Fastify, PostgreSQL, MongoDB, and Redis**.
 - 🤖 I build and explore Generative AI and Agentic AI systems using RAG, LLMs, vector embeddings, semantic search, LangChain, LangGraph, and MCP.
